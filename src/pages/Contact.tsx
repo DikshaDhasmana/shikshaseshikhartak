@@ -64,9 +64,8 @@ const Contact: React.FC = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Visit Us</h3>
               <p className="text-gray-600">
-                Sector 2C/256, First Floor<br />
-                Near Mewar Institute, Vasundhara<br />
-                Ghaziabad, Uttar Pradesh - 201012
+                2C/126, Vasundhara />
+                Ghaziabad, Uttar Pradesh
               </p>
             </div>
 
@@ -126,12 +125,11 @@ const Contact: React.FC = () => {
                 attribution='&copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a> contributors'
                 url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
               />
-              <Marker position={[28.66875, 77.37558]}>
+              <Marker position={[28.40104, 77.22348]}>
                 <Popup>
                   Shiksha Se Shikhar Tak<br />
-                  Sector 2C/256, First Floor<br />
-                  Near Mewar Institute, Vasundhara<br />
-                  Ghaziabad, Uttar Pradesh - 201012
+                  2C/126, Vasundhara />
+                  Ghaziabad, Uttar Pradesh
                 </Popup>
               </Marker>
             </MapContainer>
