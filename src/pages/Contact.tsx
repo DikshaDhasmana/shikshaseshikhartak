@@ -64,7 +64,7 @@ const Contact: React.FC = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Visit Us</h3>
               <p className="text-gray-600">
-                2C/126, Vasundhara />
+                2C/126, Vasundhara <br />
                 Ghaziabad, Uttar Pradesh
               </p>
             </div>
@@ -125,10 +125,10 @@ const Contact: React.FC = () => {
                 attribution='&copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a> contributors'
                 url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
               />
-              <Marker position={[28.40104, 77.22348]}>
+              <Marker position={[28.669556, 77.376333]}>
                 <Popup>
                   Shiksha Se Shikhar Tak<br />
-                  2C/126, Vasundhara />
+                  2C/126, Vasundhara <br />
                   Ghaziabad, Uttar Pradesh
                 </Popup>
               </Marker>
