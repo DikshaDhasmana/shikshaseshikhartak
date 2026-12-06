@@ -3,6 +3,8 @@ import lorIntegreon from '../assets/lorintegreon.jpg';
 import lorBLS from '../assets/lorbls.jpg';
 
 // Import company logos
+import svamtoyal_logo from '../assets/svamtoyal_logo.jpeg';
+import idbibank_logo from '../assets/idbibank_logo.jpeg';
 import integreon_logo from '../assets/integreon_logo.jpeg';
 import bls_logo from '../assets/bls_logo.png';
 import powerparts_logo from '../assets/powerparts_logo.jpeg';
@@ -11,6 +13,8 @@ import capgemini_logo from '../assets/capgemini_logo.png';
 
 const CSR: React.FC = () => {
   const companies = [
+    { name: 'Svam Toyal Packaging Industries Pvt. Ltd.', logo: svamtoyal_logo },
+    { name: 'IDBI Bank', logo: idbibank_logo },
     { name: 'Integreon Managed Solutions (India) Pvt. Ltd.', logo: integreon_logo },
     { name: 'Big Language Solutions', logo: bls_logo },
     { name: 'Power Parts Private Limited', logo: powerparts_logo },
