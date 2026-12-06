@@ -3,8 +3,8 @@ import lorIntegreon from '../assets/lorintegreon.jpg';
 import lorBLS from '../assets/lorbls.jpg';
 
 // Import company logos
-import svamtoyal_logo from '../assets/svamtoyal_logo.jpeg';
-import idbibank_logo from '../assets/idbibank_logo.jpeg';
+import svamtoyal_logo from '../assets/svamtoyal_logo.png';
+import idbibank_logo from '../assets/idbibank_logo.jpg';
 import integreon_logo from '../assets/integreon_logo.jpeg';
 import bls_logo from '../assets/bls_logo.png';
 import powerparts_logo from '../assets/powerparts_logo.jpeg';
