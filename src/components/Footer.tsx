@@ -84,9 +84,8 @@ const Footer: React.FC = () => {
               <div className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 text-orange-500 mt-1" />
                 <span className="text-gray-300 leading-relaxed">
-                  Sector 2C/256, First Floor <br />
-                  Near Mewar Institute, Vasundhara <br />
-                  Ghaziabad, Uttar Pradesh - 201012
+                  2C/126, Vasundhara <br />
+                  Ghaziabad, Uttar Pradesh
                 </span>
               </div>
             </div>
